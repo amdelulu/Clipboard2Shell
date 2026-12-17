@@ -46,9 +46,13 @@ Download/Fetch The `clipboard2shell.sh` Script above in the repo.
 ## Usage
 
 1- Download `clipboard2shell.sh`.
+
 2- `chmod +x clipboard2shell.sh`.
+
 3- `bash clipboard2shell.sh`.
+
 4- Copy Payload Displayed.
+
 5- Trigger ClipBoard History [Win + V]
 
 To reproduce against a real, unpatched (`< 3.2.0`) iNiR install.
