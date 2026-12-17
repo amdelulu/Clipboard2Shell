@@ -10,13 +10,7 @@ Copying a maliciously crafted string and viewing clipboard history is enough to 
 
 ## Videos
 
-<video controls width="100%">
-  <source src="./id.mp4" type="video/mp4" />
-</video>
-
-<video controls width="100%">
-  <source src="./shell.mp4" type="video/mp4" />
-</video>
+https://github.com/user-attachments/assets/9024066a-dad1-41c7-bfa8-03cdc8df84e1
 
 ## Root cause
 
